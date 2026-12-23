@@ -1,0 +1,3 @@
+{"type":"minecraft:crafting_shaped","pattern":["LG ","LLL"],
+ "key":{"L":{"item":"minecraft:leather"},"G":{"item":"minecraft:green_dye"}},
+ "result":{"id":"objetos:croc","count":1}}

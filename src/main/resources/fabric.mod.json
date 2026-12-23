@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "objetos",
+  "version": "${version}",
+  "name": "Objetos Especiales",
+  "description": "Tres objetos con poderes unicos.",
+  "license": "CC0-1.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.objetos.ObjetosMod"],
+    "client": ["com.objetos.ObjetosCliente"]
+  },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.1", "java": ">=21", "fabric-api": "*" }
+}

@@ -1,0 +1,3 @@
+{"type":"minecraft:crafting_shaped","pattern":[" I ","IFI","III"],
+ "key":{"I":{"item":"minecraft:iron_ingot"},"F":{"tag":"minecraft:small_flowers"}},
+ "result":{"id":"objetos:spray_axe","count":1}}
